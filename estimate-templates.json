@@ -1,0 +1,27 @@
+{
+  "companies": {
+    "john_murphy_construction": {
+      "id": 1,
+      "company_name": "John Murphy Construction Co.",
+      "standard_note": "All permits and inspections are included. All material is guaranteed to be as specified, and the above work to be performed in accordance with the drawings and specifications submitted and completed in a substantial workmanlike manner. Owner to carry fire, tornado and other necessary insurance upon above work. Workman's Compensation and Public Liability Insurance on above work to be taken out by John Murphy Construction Co.",
+      "standard_footer": "All work guaranteed for lifetime of structure not to leak or seep. (guarantee does not include city sewer backup)",
+      "default_due_days": 30
+    }
+  },
+  "users": {
+    "paul_bosch": {
+      "id": 9,
+      "name": "Paul Bosch",
+      "email": "",
+      "phone": "",
+      "address": "13 Tree Way Westlake, OH",
+      "first_estimate_date": "2026-02-14",
+      "preferences": {
+        "notes_override": null,
+        "footer_override": null,
+        "default_due_days": 30
+      },
+      "notes": "Residential customer - 13 Tree Way Westlake property"
+    }
+  }
+}
